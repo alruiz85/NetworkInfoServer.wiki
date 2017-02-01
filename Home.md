@@ -22,6 +22,7 @@ Para funcionar, la aplicación requiere de los siguientes permisos:
 Debido a la particularidad de Android 6 y superiores en relación a los permisos, se ha implementado la funcionalidad para comprobar el permiso de localización, y en caso de estar deshabilitado, pedir al usuario que lo habilite en tiempo de ejecución.
 
 Este permiso es necesario para conseguir la localización de la celda a la que se está conectado.
+
     telephonyManager.getCellLocation()
 
 ## Gestión IP
