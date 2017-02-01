@@ -110,4 +110,5 @@ Una vez que el servidor devuelve las IP, debemos escribir la IP correcta en el c
 
 ## Capturas
 ![alt text](http://i63.tinypic.com/2ns4b60.png "Cliente")
+
 ![alt text](http://i66.tinypic.com/34rzref.png "Servidor")
