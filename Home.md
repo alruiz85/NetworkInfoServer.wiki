@@ -40,6 +40,8 @@ Para conseguir la IP pública real, se han utilizado los servicios web de Amazon
 ## TelephonyManager
 [Documentación oficial.](https://developer.android.com/reference/android/telephony/TelephonyManager.html)
 
+Esta clase nos permite acceder a la información relativa a los servicios de telefonía de un dispositivo.
+
 ## ServiceState
 [Documentación oficial.](https://developer.android.com/reference/android/telephony/ServiceState.html)
 
