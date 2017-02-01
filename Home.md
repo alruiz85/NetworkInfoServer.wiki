@@ -57,7 +57,48 @@ Métodos utilizados:
 ## ServiceState
 [Documentación oficial.](https://developer.android.com/reference/android/telephony/ServiceState.html)
 
-## Errores y bugs pendientes
+Esta clase nos devuelve el estado actual del teléfono:
+* IN_SERVICE: Teléfono registrado en la red.
+* OUT_OF_SERVICE: Señal de radio no disponible, una causa puede ser por tener el modo avión activado.
+* EMERGENCY_ONLY: Sólo números de emergencia están disponibles. Este modo está disponible cuando se inicia el dispositivo sin una SIM válida.
+* POWER_OFF: Radio apagada.
+
+Para la obtención del estado, he creado un listener que extiende de PhoneStateListener y lo he implementado de la siguiente manera:
+
+    listener = new StateListener() {
+            @Override
+            public void onServiceStateChanged(ServiceState serviceState) {
+                switch (serviceState.getState()) {
+                    case ServiceState.STATE_IN_SERVICE:
+                        serviceState.setState(ServiceState.STATE_IN_SERVICE);
+                        onItemRetrievedListener.onSuccess(ServiceState.STATE_IN_SERVICE);
+                        break;
+                    case ServiceState.STATE_OUT_OF_SERVICE:
+                        serviceState.setState(ServiceState.STATE_OUT_OF_SERVICE);
+                        onItemRetrievedListener.onSuccess(ServiceState.STATE_OUT_OF_SERVICE);
+                        break;
+                    case ServiceState.STATE_EMERGENCY_ONLY:
+                        serviceState.setState(ServiceState.STATE_EMERGENCY_ONLY);
+                        onItemRetrievedListener.onSuccess(ServiceState.STATE_EMERGENCY_ONLY);
+                        break;
+                    case ServiceState.STATE_POWER_OFF:
+                        serviceState.setState(ServiceState.STATE_POWER_OFF);
+                        onItemRetrievedListener.onSuccess(ServiceState.STATE_POWER_OFF);
+                        break;
+                    default:
+                        onItemRetrievedListener.onError("Error retrieving service state");
+                        break;
+                }
+            }
+        };
+        telephonyManager.listen(listener, PhoneStateListener.LISTEN_SERVICE_STATE);
+
+## Errores y bugs
+
+## Trabajo pendiente
+Implementar:
+* setRegisterOn
+* setRegisterOff 
 
 ## Funcionamiento
 
