@@ -11,6 +11,9 @@ El propósito del servidor es recopilar los siguientes datos y enviarlos vía so
 * Código de la operadora.
 * Tipo de red a la que se está conectado.
 
+## Patrón de diseño (MVP)
+En el desarrollo de esta aplicación se ha utilizado el patrón Modelo Vista Presentador, al que se le han añadido varias capas mas, como por ejemplo los interactors, que se van a encargar de ejecutar las operaciones necesarias para obtener la información relativa a la telefonía.
+
 ## Permisos
 Para funcionar, la aplicación requiere de los siguientes permisos:
 
@@ -29,6 +32,10 @@ Este permiso es necesario para conseguir la localización de la celda a la que s
 Para la correcta conexión cliente-servidor, se han añadido un par de métodos que se ejecutan al iniciar la aplicación Android, que nos devuelven la IP del servidor.
 Si estamos en una red local, deberemos utilizar dicha IP. En caso de estar en otra localización o desde una red móvil, debemos utilizar la IP pública.
 Se ha probado la conexión en ambos escenarios satisfactoriamente.
+
+Para conseguir la IP pública real, se han utilizado los servicios web de Amazon, realizando una petición a la siguiente URL:
+
+    http://checkip.amazonaws.com/
 
 ## TelephonyManager
 [Documentación oficial.](https://developer.android.com/reference/android/telephony/TelephonyManager.html)
