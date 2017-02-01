@@ -43,6 +43,7 @@ Para conseguir la IP pública real, se han utilizado los servicios web de Amazon
 Esta clase nos permite acceder a la información relativa a los servicios de telefonía de un dispositivo.
 
 Métodos utilizados:
+
             telephonyManager.getNetworkOperatorName();
             telephonyManager.getCellLocation();
             getSignalStrength(telephonyManager);
