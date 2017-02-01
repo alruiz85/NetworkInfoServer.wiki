@@ -26,6 +26,9 @@ Este permiso es necesario para conseguir la localización de la celda a la que s
     telephonyManager.getCellLocation()
 
 ## Gestión IP
+Para la correcta conexión cliente-servidor, se han añadido un par de métodos que se ejecutan al iniciar la aplicación Android, que nos devuelven la IP del servidor.
+Si estamos en una red local, deberemos utilizar dicha IP. En caso de estar en otra localización o desde una red móvil, debemos utilizar la IP pública.
+Se ha probado la conexión en ambos escenarios satisfactoriamente.
 
 ## TelephonyManager
 [Documentación oficial.](https://developer.android.com/reference/android/telephony/TelephonyManager.html)
