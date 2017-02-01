@@ -102,9 +102,9 @@ Implementar:
 ## Funcionamiento
 Debemos ejecutar y abrir ambas aplicaciones, una vez iniciadas, el primer paso será iniciar el servidor, pulsando el botón "START SERVER".
 
-En primer lugar el teléfono comprobará los permisos, y en caso de que no esté habilitado el acceso a la locación, nos lanzará un mensaje para activarlo. 
+En primer lugar, el teléfono comprobará los permisos, y en caso de que no esté habilitado el acceso a la locación, nos lanzará un mensaje para activarlo. 
 
-Lo siguiente que se va a ejecutar es la petición de las IP's, de forma que se muestren en la pantalla del servidor. En caso de que estemos en una red local, deberemos coger la IP local, si nos encontramos en el exterior o conectado a una red de datos móvil, cogemos la IP pública.
+Lo siguiente que se va a ejecutar es la petición de las IP, de forma que se muestren en la pantalla del servidor. En caso de que estemos en una red local, deberemos coger la IP local, si nos encontramos en el exterior o conectado a una red de datos móvil, cogemos la IP pública.
 
 Una vez que el servidor devuelve las IP, debemos escribir la IP correcta en el cliente, en el textfield preparado para ello. Una vez escrita, podemos iniciar el cliente. Esto crea una nueva nueva conexión con el servidor. El siguiente paso será desde el propio cliente, iniciar la petición de "getRadio", el servidor recibirá dicha instrucción y le devolverá al cliente en formato JSON los datos que ha recogido relativos a la telefonía.
 
