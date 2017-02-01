@@ -42,6 +42,17 @@ Para conseguir la IP pública real, se han utilizado los servicios web de Amazon
 
 Esta clase nos permite acceder a la información relativa a los servicios de telefonía de un dispositivo.
 
+Métodos utilizados:
+            telephonyManager.getNetworkOperatorName();
+            telephonyManager.getCellLocation();
+            getSignalStrength(telephonyManager);
+            telephonyManager.getNetworkCountryIso();
+            telephonyManager.getNetworkOperator();
+            telephonyManager.getNetworkType();
+            telephonyManager.getSimOperator();
+            telephonyManager.getSimOperatorName();
+
+
 ## ServiceState
 [Documentación oficial.](https://developer.android.com/reference/android/telephony/ServiceState.html)
 
